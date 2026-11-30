@@ -1,6 +1,6 @@
 # 🐳 Ejemplo 01 — Primeros contenedores
 
-> 📌 **Requisito:** Docker instalado (ver la [guía](../README.md#-4-instalación-y-configuración)).
+> 📌 **Requisito:** Docker instalado (ver la [guía](../01-guia/guia-docker.md#-4-instalación-y-configuración)).
 
 ## 💻 Comandos
 

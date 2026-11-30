@@ -41,7 +41,7 @@ repository:
 # ─────────────────────────────────────────────────────────────
 discovery:
   unit_level: 1                    # cada carpeta de la raíz = una unidad, sin importar su nombre
-  root_files: "INCLUDE"            # el README.md es la guía principal del curso
+  root_files: "IGNORE"             # los archivos sueltos en la raíz (README, LICENSE...) no son contenido
   skip_hidden: true                # omite carpetas y archivos que empiezan con punto
   recursive: true                 # recorre todas las subcarpetas de la unidad
   max_depth: 10
